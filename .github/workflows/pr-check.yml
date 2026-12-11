@@ -22,7 +22,7 @@ jobs:
           java-version: ${{ matrix.java_version }}
 
       - name: Set up Maven cache
-        uses: actions/cache@v1
+        uses: actions/cache@v6
         with:
           path: ~/.m2/repository
           key: ${{ runner.os }}-maven-${{ hashFiles('**/pom.xml') }}
